@@ -8,6 +8,13 @@
     min-height: 100vh;   /* height:100px hata do */
     display: flex;
 }
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
 .leftcontact{
     width: 50%;
     height: 100vh;
@@ -28,6 +35,34 @@
     display: flex;
     align-items: center;
     justify-content: center;
+}
+.contact-info{
+    margin-top:20px;
+    color:white;
+}
+
+.contact-info h2{
+    color:#55c7de;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.contact-info p{
+    line-height:1.6;
+    color:#d5d5d5;
+}
+
+.contact-details{
+    margin-top:18px;
+}
+
+.contact-details h4{
+    color:#55c7de;
+    margin-bottom:5px;
+}
+
+.contact-details p{
+    color:white;
 }
 @media (max-width:750px){
 

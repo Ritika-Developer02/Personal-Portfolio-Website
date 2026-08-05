@@ -67,6 +67,7 @@
     justify-content: center;
     flex-direction: column;
     gap: 30px;
+    overflow: hidden;
 }
 
 @media (max-width: 750px) {

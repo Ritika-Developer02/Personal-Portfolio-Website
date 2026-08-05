@@ -23,7 +23,8 @@ const Home = () => {
               />
             </div>
           </div>
-          <button>HIRE ME</button>
+          
+          <a href="/RitikaResume.pdf" target="_blank"><button className='resume-bth'>Resume</button></a>
         </div>
 
 

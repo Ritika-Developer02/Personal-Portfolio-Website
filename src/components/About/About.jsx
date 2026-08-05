@@ -46,7 +46,7 @@ const About = () => {
                 <span>College Name</span> :S.D. College of engineering and technology
               </li>
               <li>
-                <span>University</span> :D. APJ Abdul Kalam Technical University
+                <span>University</span> :Dr. A.P.J. Abdul Kalam Technical University
               </li>
             </ul>
           </div>
@@ -71,9 +71,9 @@ const About = () => {
 
       </div>
       <div className="rightabout">
-        <Card title="Frontend Development" image={front}/>
-        <Card title="JavaScript" image={js}/>
-        <Card title="Python" image = {py}/>
+        <Card title="Frontend Dev." image={front} type="Skill"/>
+        <Card title="JavaScript" image={js} type="Skill"/>
+        <Card title="Python" image = {py} type="Skill"/>
       </div>
     </div>
   )
